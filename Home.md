@@ -13,3 +13,4 @@ Our [sc-rna-seq-snap](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap) pi
  
 
 Snap is an initiative of the [Bioinformatics Core at the Department of Developmental Neurobiology at the St. Jude Children's Research Hospital](https://www.stjude.org/research/departments/developmental-neurobiology/shared-resources/bioinformatic-core.html).
+
