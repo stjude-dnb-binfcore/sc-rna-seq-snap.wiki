@@ -1,4 +1,4 @@
-If you need support or have questions regarding the project, feel free to join our Slack support channel.
+If you need support or have questions, feel free to join our Slack support channel.
 
 
 1. **Request an Invitation**: If you're interested in joining our Slack channel for project-related discussions, troubleshooting, questions,  and support, you can request an invite by [clicking here](mailto:antonia.chroni@stjude.org?subject=Slack%20Invite%20Request).
