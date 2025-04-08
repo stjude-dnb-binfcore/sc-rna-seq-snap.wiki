@@ -1,9 +1,10 @@
 Welcome to the sc-rna-seq-snap wiki!
 
+Our [sc-rna-seq-snap](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap) pipeline is now ready for use  :rocket:  
 
-Our [sc-rna-seq-snap](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap) pipeline is now ready for use! 
 
-:rocket:  **Snap** is a comprehensive suite of tools and workflows for analyzing single-cell and single-nucleus RNA (sc/snRNA) data from 10X Genomics sequencing technology supporting human, mouse, and dual genome cohorts. 
+**Snap**  is a comprehensive suite of tools and workflows for analyzing single-cell and single-nucleus RNA (sc/snRNA) data from 10X Genomics sequencing technology supporting human, mouse, and dual genome cohorts. Snap is an initiative of the [Bioinformatics Core](https://www.stjude.org/research/departments/developmental-neurobiology/shared-resources/bioinformatic-core.html) at the Department of Developmental Neurobiology at the St. Jude Children's Research Hospital.
+
 
 🐳  A pre-built [Docker image](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap/tree/main/run-container) is available, containing all the necessary tools, packages, and dependencies to seamlessly run the code and analysis modules. 
  
@@ -11,6 +12,3 @@ Our [sc-rna-seq-snap](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap) pi
  
 📝  A comprehensive [tutorial](https://github.com/stjude-dnb-binfcore/trainings/blob/main/courses/sc-rna-seq-snap-repo/tutorial/snap-tutorial-docs/Documentation-snap-repo-tutorial-2025-02-18.pdf) is available, and training sessions can be provided upon request.
  
-
-Snap is an initiative of the [Bioinformatics Core at the Department of Developmental Neurobiology at the St. Jude Children's Research Hospital](https://www.stjude.org/research/departments/developmental-neurobiology/shared-resources/bioinformatic-core.html).
-
