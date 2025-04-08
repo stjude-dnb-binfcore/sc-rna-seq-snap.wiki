@@ -1,7 +1,9 @@
 Welcome to the sc-rna-seq-snap wiki!
 
 
-Our [sc-rna-seq-snap](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap) pipeline is now fully ready for use! Snap is a comprehensive suite of tools and workflows for analyzing single-cell and single-nucleus RNA (sc/snRNA) data from 10X Genomics sequencing technology supporting human, mouse, and dual genome cohorts. 
+Our [sc-rna-seq-snap](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap) pipeline is now fully ready for use! 
+
+**Snap** is a comprehensive suite of tools and workflows for analyzing single-cell and single-nucleus RNA (sc/snRNA) data from 10X Genomics sequencing technology supporting human, mouse, and dual genome cohorts. 
 
 A pre-built [Docker image](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap/tree/main/run-container) is available, containing all the necessary tools, packages, and dependencies to seamlessly run the code and analysis modules. 
  
