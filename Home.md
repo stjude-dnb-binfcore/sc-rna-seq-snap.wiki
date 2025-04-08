@@ -1,6 +1,6 @@
 Welcome to the sc-rna-seq-snap wiki!
 
-Our [sc-rna-seq-snap](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap) pipeline is now ready for use  :rocket:  
+Our [sc-rna-seq-snap](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap) pipeline is now ready for use!
 
 
 **Snap**  is a comprehensive suite of tools and workflows for analyzing single-cell and single-nucleus RNA (sc/snRNA) data from 10X Genomics sequencing technology supporting human, mouse, and dual genome cohorts. Snap is an initiative of the [Bioinformatics Core](https://www.stjude.org/research/departments/developmental-neurobiology/shared-resources/bioinformatic-core.html) at the Department of Developmental Neurobiology at the St. Jude Children's Research Hospital.
