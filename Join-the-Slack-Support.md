@@ -1,5 +1,3 @@
-## Join Our Slack Support Channel
-
 If you need support or have questions regarding the project, feel free to join our Slack support channel.
 
 
