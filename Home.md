@@ -7,7 +7,7 @@ Our [sc-rna-seq-snap](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap) pi
 
 🐳  A pre-built [Docker image](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap/tree/main/run-container) is available, containing all the necessary tools, packages, and dependencies to seamlessly run the code and analysis modules. 
  
-📊  **Snap** contains [self-contained modules](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap/blob/main/analyses/README.md) for upstream and downstream analyses that can be executed independently or as part of a larger analysis pipeline. Each module will generate plots, results, and (html/pdf) reports, as needed. 
+📊 [Self-contained modules](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap/blob/main/analyses/README.md) for upstream and downstream analyses are available and can be executed independently or as part of a larger analysis pipeline. Each module will generate plots, results, and (html/pdf) reports, as needed. 
  
 📝  A comprehensive [tutorial](https://github.com/stjude-dnb-binfcore/trainings/blob/main/courses/sc-rna-seq-snap-repo/tutorial/snap-tutorial-docs/Documentation-snap-repo-tutorial-2025-02-18.pdf) is available, and training sessions can be provided upon request.
  
