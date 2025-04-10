@@ -1,5 +1,5 @@
 
-*Note: Access in our Slack channel is currently limited to **St. Jude** users only.*
+*Note: Access in our Slack channel is currently limited to **St. Jude Children's Research Hospital** users only.*
 
 
 If you need support or have questions, feel free to join our Slack support channel.
