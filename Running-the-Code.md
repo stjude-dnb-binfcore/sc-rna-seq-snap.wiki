@@ -1,6 +1,6 @@
 1. Configure Your Parameters
 
-Replace the project_parameters.Config.yaml file with your own file paths and parameters.
+Replace the `project_parameters.Config.yaml` file with your own file paths and parameters.
 
 2. Navigate to an Analysis Module
 
