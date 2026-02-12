@@ -16,8 +16,9 @@ To begin using the Snap pipeline, follow the instructions below to set up the en
 
 ### Tutorial and Documentation
 
-For a step-by-step guide on how to access the code, run the analysis, and request memory from the HPCF cluster, refer to the current wiki page.
+📝  For a step-by-step guide on how to access the code, run the analysis, and request memory from the HPCF cluster, refer to the [README file](https://github.com/stjude-dnb-binfcore/sc-rna-seq-snap/blob/main/README.md) or the current Snap wiki page. Training sessions can also be provided upon request for St Jude users.
 
-📝  For best practices and detailed guidelines on effectively using the Snap pipeline, please review the [Tutorial and documentation for the snap pipeline](https://github.com/stjude-dnb-binfcore/trainings/blob/main/courses/sc-rna-seq-snap-repo/tutorial/snap-tutorial-docs). Training sessions can also be provided upon request.
+> [Tutorial and documentation for the snap pipeline](https://github.com/stjude-dnb-binfcore/trainings/blob/main/courses/sc-rna-seq-snap-repo/tutorial/snap-tutorial-docs). (legacy): This material reflects a previous version of the Snap pipeline and is no longer actively maintained or supported. It is retained for reference purposes only.
+
 
 
